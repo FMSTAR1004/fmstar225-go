@@ -7,7 +7,7 @@ const TARGETS = [
   "https://fmstar225.vercel.app/",
   "https://fmstar225.lovable.app/",
   "https://keen-dodol-e4e9d4.netlify.app/",
-  "https://rounded-split-i9roz.ship.place/",
+  "https://glacier-brush-aqbwf.ship.place/",
   "https://fmstar.bolt.host/"
 ];
 
