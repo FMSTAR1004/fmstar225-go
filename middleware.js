@@ -5,7 +5,7 @@ const TARGETS = [
   "https://fmstar225-2448f9.gitlab.io/",
   "https://fmstar1004-v237.web.app",
   "https://fmstar225.vercel.app/",
-  "https://fmstar225.lovable.app/",
+  "https://parallel-design-delight.lovable.app/",
   "https://keen-dodol-e4e9d4.netlify.app/",
   "https://glacier-brush-aqbwf.ship.place/",
   "https://fmstar.bolt.host/"
